@@ -59,7 +59,7 @@ Un equipo del refugio guarda todo y los celulares entran por el Wi‑Fi. Sin nub
 
 | Sistema | Archivo |
 |---|---|
-| Android 10 o posterior | `UrbanPets-2.0.0-beta-android-arm64.apk` |
+| Android 7 o posterior (64 bits) | `UrbanPets-2.0.0-beta-android-arm64.apk` |
 | Linux | `UrbanPets-2.0.0-beta-linux-x64.tar.gz` |
 
 Uso gratuito. No es software libre: el código fuente no se entrega.
