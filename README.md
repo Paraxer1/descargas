@@ -77,6 +77,15 @@ gpg --import grapa-firma.asc && gpg --verify SHA256SUMS.asc SHA256SUMS
 
 En Windows, el instalador usa una firma propia, así que SmartScreen puede avisar la primera vez: comprueba el SHA‑256 antes de continuar.
 
+## Avisos legales y componentes de terceros
+
+- Términos y privacidad: [Grapa](https://paraxerlab.com/grapa/privacidad) · [sitio y apps](https://paraxerlab.com/privacidad).
+- Licencias de los componentes de terceros incluidos: [Grapa](avisos/Grapa-avisos-de-terceros.txt) · [Urban Pets](avisos/UrbanPets-avisos-de-terceros.txt).
+- Grapa usa `heic-to` (LGPL-3.0, incluye libheif y libde265) para abrir fotos HEIC. Su código fuente está en
+  [hoppergee/heic-to](https://github.com/hoppergee/heic-to) y [strukturag/libheif](https://github.com/strukturag/libheif).
+  Se carga como un módulo aparte que puede sustituirse por otra versión del mismo componente.
+- Urban Pets guarda sus datos con SQLite (dominio público). Grapa en Android usa ML Kit y Google Play services, sujetos a los términos de Google.
+
 ## Licencia
 
-Software propietario de Paraxer Labs, de uso gratuito en las versiones publicadas aquí. Ver [LICENSE](LICENSE).
+Software propietario de Paraxer Labs. Urban Pets es de uso gratuito. Ver [LICENSE](LICENSE).
